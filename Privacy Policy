@@ -1,0 +1,5 @@
+1. Information We Collect • Account Information: When you sign in via Google, we collect your name, email address, and profile picture to create your Talkly profile. • User-Generated Content: We store the characters you create and the messages you send. • Profile Data: Your birth year for age verification and any bio/gender info you provide. • Technical Data: We use Firebase Analytics to collect usage data to improve the app.
+2. How We Use Your Information • To provide and maintain the chat service. • To personalize your experience. • To ensure age requirements are met. • To display advertisements via Google AdMob.
+3. Third-Party Services Talkly uses: • Google Firebase: Auth, Firestore, and Analytics. • Google AdMob: For personalized ads. • Coil: For image loading.
+4. Children’s Privacy Talkly includes age verification. We do not knowingly collect personal information from children under 16. If we discover a user is under the age limit, we will delete their information immediately.
+5. Contact Us If you have any questions, contact us via the app support.
